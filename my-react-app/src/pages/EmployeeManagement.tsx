@@ -316,7 +316,6 @@ const EmployeeManagement: React.FC = () => {
 
       <header className="app-header">
         <h1 className="app-title">Employee Management System</h1>
-        <p className="app-subtitle">Manage your organization's workforce efficiently</p>
       </header>
 
       <main className="main-content">
