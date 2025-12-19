@@ -11,7 +11,7 @@ export default function EmployeeTable() {
             <div className="empty-state-icon">👥</div>
             <h3 className="empty-state-title">No employees yet</h3>
             <p className="empty-state-description">
-              Add your first employee using the form above to get started.
+              Add your first employee using the form above.
             </p>
           </div>
         </div>
